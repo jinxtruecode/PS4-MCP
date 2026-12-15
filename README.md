@@ -13,6 +13,8 @@ provenance) and, since the LncUtil names do not resolve via dlsym on current
 firmware, the server derives LncUtil offsets at runtime from the console's own
 module ELF (downloaded via FTP) — nothing is hard-coded per firmware.
 
+⚠️ Heads up: this project was vibe-coded — expect rough edges, experimental hacks, and plenty of trial and error along the way.
+
 ## Requirements
 
 - A PS4 with GoldHEN running and, in **GoldHEN > Server Settings**:
