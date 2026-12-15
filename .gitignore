@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+payload/lib/*.o
+payload/lib/lib.a
+*.elf
+*.bak
+*.pkg
+qa-reports/
+dev/last_real_run*.json
+.env
+opencode.json
+*.log
