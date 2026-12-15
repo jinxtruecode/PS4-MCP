@@ -263,3 +263,5 @@ ftp_size_check.py / read_goldhen_logs.py / analyze_psr.py   one-off diagnostics
 GPL-3.0 — see `LICENSE`. The payload (`payload/dpi_install.c`) is based on the
 Direct Package Installer by marcussacana (GPL-3.0) and on ItemzFlow /
 LightningMods flows (GPL-3.0). Requires GoldHEN on the console.
+
+- Discord: `jinxtruecode_91893`
