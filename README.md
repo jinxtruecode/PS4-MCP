@@ -264,4 +264,6 @@ GPL-3.0 — see `LICENSE`. The payload (`payload/dpi_install.c`) is based on the
 Direct Package Installer by marcussacana (GPL-3.0) and on ItemzFlow /
 LightningMods flows (GPL-3.0). Requires GoldHEN on the console.
 
-- Discord: `jinxtruecode_91893`
+## Contact
+
+Dev Discord: jinxtruecode_91893
