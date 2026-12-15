@@ -178,7 +178,7 @@ current firmware (they live in the secondary `libSceLncUtil` library inside
   failure degrades to the by-name/SystemService path.
 - The payload validates each candidate (same loaded segment as the control
   symbol, plausible prologue bytes) and only then calls it, logging
-  `LncUtilInitialize(off) rv=`, `usando sceLncUtilLaunchApp (offset)`,
+  `LncUtilInitialize(off) rv=`, `using sceLncUtilLaunchApp (offset)`,
   `LaunchApp(off) rv=`, `LncUtilSetAppFocus(off) rv=`.
 - If any step is unavailable or fails, it falls back to
   `sceLncUtilLaunchApp` by name (if it ever resolves) or
@@ -229,7 +229,7 @@ Single entry point (offline by default; real phases are opt-in):
   avoid the first launch right after installing (let BGFT finish; preferably
   reboot first).
 - **Game opens but pad is dead**: you are likely on the SystemService-only
-  path — check the payload log for `usando sceLncUtilLaunchApp (offset)` and
+  path — check the payload log for `using sceLncUtilLaunchApp (offset)` and
   `LncUtilSetAppFocus(off) rv=0x00000000`. Enable TTY Redirect for app logs.
 - **Kill returns non-zero rv**: known limitation (`0x80940004` in the injected
   context); transmission + a responsive console still count.
@@ -268,4 +268,6 @@ Dev Discord: jinxtruecode_91893
 
 GPL-3.0 — see `LICENSE`. The payload (`payload/dpi_install.c`) is based on the
 Direct Package Installer by marcussacana (GPL-3.0) and on ItemzFlow /
-LightningMods flows (GPL-3.0). Requires GoldHEN on the console.
+LightningMods flows (GPL-3.0). `payload/ps4-libjbc/` is vendored from
+[sleirsgoevy/ps4-libjbc](https://github.com/sleirsgoevy/ps4-libjbc) (upstream
+ships no license file). Requires GoldHEN on the console.
