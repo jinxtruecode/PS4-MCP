@@ -258,12 +258,12 @@ ps4test.py / ps4ftp.py     small dev helpers (payload send / FTP with retry)
 ftp_size_check.py / read_goldhen_logs.py / analyze_psr.py   one-off diagnostics
 ```
 
-## License & credits
+## Contact
+
+Dev Discord: jinxtruecode_91893
+
+## License
 
 GPL-3.0 — see `LICENSE`. The payload (`payload/dpi_install.c`) is based on the
 Direct Package Installer by marcussacana (GPL-3.0) and on ItemzFlow /
 LightningMods flows (GPL-3.0). Requires GoldHEN on the console.
-
-## Contact
-
-Dev Discord: jinxtruecode_91893
